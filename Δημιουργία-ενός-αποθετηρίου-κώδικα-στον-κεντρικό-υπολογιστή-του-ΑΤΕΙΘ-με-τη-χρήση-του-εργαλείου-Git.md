@@ -4,4 +4,49 @@
 
 **Απαραίτητες γνώσεις:**
 
-* [Βασικές γνώσεις του εργαλείου Git](https://code.google.com/p/msc-it-teithe-gr-2014-m102-project/wiki/Git)
+* [Βασικές γνώσεις του εργαλείου Git](Βασικές-γνώσεις-του-εργαλείου-Git)
+
+***
+
+**Βήματα**
+
+```sh
+$ pwd
+home/student/x0405/anselal
+```
+```sh
+$ git init --bar myrepo.git
+```
+```sh
+$ git config --global user.name "Anastasios Selalmazidis"
+```
+```sh
+$ git config --global user.email "anselal@it.teithe.gr"
+```
+```sh
+$ git config --global push.default simple
+```
+```sh
+$ git config --list
+```
+```sh
+$ git clone ssh://anselal@aetos.it.teithe.gr:22/home/student/x0405/anselal/myrepo.git
+```
+```sh
+$ cd myrepo
+```
+```sh
+$ touch README.md
+```
+```sh
+$ git add README.md
+```
+```sh
+$ git commit -m "First commit. Add README.md file"
+```
+```sh
+$ git push
+```
+```sh
+$ git log
+```
